@@ -1,0 +1,174 @@
+{
+    "Andhra Pradesh": {
+        "Nellore": [
+            "Drinkable",
+            "Agriculture"
+        ]
+    },
+    "Assam": {
+        "Cachar": [
+            "Drinkable",
+            "Agriculture"
+        ]
+    },
+    "Bihar": {
+        "Bhagalpur": [
+            "Agriculture",
+            "Drinkable"
+        ],
+        "Gaya": [
+            "Drinkable",
+            "Agriculture"
+        ]
+    },
+    "Chhattisgarh": {
+        "Bilaspur": [
+            "Drinkable"
+        ]
+    },
+    "Gujarat": {
+        "Ahmedabad": [
+            "Drinkable",
+            "Agriculture"
+        ],
+        "Rajkot": [
+            "Drinkable",
+            "Agriculture"
+        ]
+    },
+    "Haryana": {
+        "Gurugram": [
+            "Drinkable",
+            "Agriculture"
+        ],
+        "Hisar": [
+            "Drinkable",
+            "Agriculture"
+        ]
+    },
+    "Himachal Pradesh": {
+        "Shimla": [
+            "Drinkable"
+        ]
+    },
+    "Jharkhand": {
+        "Ranchi": [
+            "Drinkable",
+            "Agriculture"
+        ]
+    },
+    "Karnataka": {
+        "Mysuru": [
+            "Drinkable",
+            "Agriculture"
+        ],
+        "Tumakuru": [
+            "Drinkable",
+            "Agriculture"
+        ]
+    },
+    "Kerala": {
+        "Kozhikode": [
+            "Drinkable",
+            "Agriculture"
+        ],
+        "Palakkad": [
+            "Drinkable",
+            "Agriculture"
+        ]
+    },
+    "Madhya Pradesh": {
+        "Indore": [
+            "Drinkable",
+            "Agriculture"
+        ],
+        "Ujjain": [
+            "Drinkable",
+            "Agriculture"
+        ]
+    },
+    "Maharashtra": {
+        "Nagpur": [
+            "Drinkable",
+            "Agriculture"
+        ],
+        "Nashik": [
+            "Drinkable",
+            "Agriculture"
+        ]
+    },
+    "Odisha": {
+        "Balasore": [
+            "Drinkable"
+        ],
+        "Ganjam": [
+            "Drinkable"
+        ]
+    },
+    "Punjab": {
+        "Jalandhar": [
+            "Drinkable",
+            "Agriculture"
+        ],
+        "Sangrur": [
+            "Drinkable",
+            "Agriculture"
+        ]
+    },
+    "Rajasthan": {
+        "Bikaner": [
+            "Drinkable",
+            "Agriculture"
+        ],
+        "Sikar": [
+            "Drinkable",
+            "Agriculture"
+        ]
+    },
+    "Tamil Nadu": {
+        "Chennai": [
+            "Drinkable",
+            "Agriculture"
+        ],
+        "Madurai": [
+            "Agriculture",
+            "Drinkable"
+        ]
+    },
+    "Telangana": {
+        "Hyderabad": [
+            "Drinkable",
+            "Agriculture"
+        ],
+        "Karimnagar": [
+            "Drinkable",
+            "Agriculture"
+        ]
+    },
+    "Uttar Pradesh": {
+        "Meerut": [
+            "Drinkable",
+            "Agriculture"
+        ],
+        "Varanasi": [
+            "Drinkable",
+            "Agriculture"
+        ]
+    },
+    "Uttarakhand": {
+        "Udham Singh Nagar": [
+            "Drinkable",
+            "Agriculture"
+        ]
+    },
+    "West Bengal": {
+        "Nadia": [
+            "Drinkable",
+            "Agriculture"
+        ],
+        "Purba Medinipur": [
+            "Drinkable",
+            "Agriculture"
+        ]
+    }
+}

@@ -1,0 +1,2788 @@
+{
+    "Andhra Pradesh_ANANTAPUR": {
+        "state": "Andhra Pradesh",
+        "district": "ANANTAPUR",
+        "historical_rain": [
+            50.0,
+            0.0,
+            39.0
+        ],
+        "historical_gw": [
+            -17.76175925925926,
+            -18.656451612903226,
+            -18.478833333333334
+        ]
+    },
+    "Andhra Pradesh_CHITTOOR": {
+        "state": "Andhra Pradesh",
+        "district": "CHITTOOR",
+        "historical_rain": [
+            14182.5,
+            19200.3,
+            11624.7
+        ],
+        "historical_gw": [
+            -15.260749999999998,
+            -16.00058364661654,
+            -15.63025
+        ]
+    },
+    "Andhra Pradesh_GUNTUR": {
+        "state": "Andhra Pradesh",
+        "district": "GUNTUR",
+        "historical_rain": [
+            557.0,
+            726.0,
+            0.0
+        ],
+        "historical_gw": [
+            -9.414274193548387,
+            -9.4025,
+            -9.051666666666668
+        ]
+    },
+    "Andhra Pradesh_KRISHNA": {
+        "state": "Andhra Pradesh",
+        "district": "KRISHNA",
+        "historical_rain": [
+            579.6,
+            504.6,
+            145.8
+        ],
+        "historical_gw": [
+            -13.158360215053763,
+            -12.907795698924732,
+            -12.502916666666666
+        ]
+    },
+    "Andhra Pradesh_KURNOOL": {
+        "state": "Andhra Pradesh",
+        "district": "KURNOOL",
+        "historical_rain": [
+            43.800000000000004,
+            23.4,
+            74.39999999999999
+        ],
+        "historical_gw": [
+            -11.630994285714285,
+            -10.66905357142857,
+            -10.95967857142857
+        ]
+    },
+    "Andhra Pradesh_Kadapa": {
+        "state": "Andhra Pradesh",
+        "district": "Kadapa",
+        "historical_rain": [
+            94.39999999999999,
+            44.400000000000006,
+            12.4
+        ],
+        "historical_gw": [
+            -38.25653225806451,
+            -28.691018518518522,
+            -22.343194444444446
+        ]
+    },
+    "Andhra Pradesh_NELLORE": {
+        "state": "Andhra Pradesh",
+        "district": "NELLORE",
+        "historical_rain": [
+            20.0,
+            59.800000000000004,
+            2.4
+        ],
+        "historical_gw": [
+            -14.615688596491228,
+            -15.03322512315271,
+            -14.653333333333334
+        ]
+    },
+    "Andhra Pradesh_PRAKASAM": {
+        "state": "Andhra Pradesh",
+        "district": "PRAKASAM",
+        "historical_rain": [
+            99.6,
+            34.199999999999996,
+            1.0
+        ],
+        "historical_gw": [
+            -7.020188172043011,
+            -6.066668202764977,
+            -6.250416666666666
+        ]
+    },
+    "Andhra Pradesh_VISAKHAPATNAM": {
+        "state": "Andhra Pradesh",
+        "district": "VISAKHAPATNAM",
+        "historical_rain": [
+            95.6,
+            357.59999999999997,
+            35.199999999999996
+        ],
+        "historical_gw": [
+            -7.95991935483871,
+            -7.378387096774193,
+            -5.852916666666666
+        ]
+    },
+    "Andhra Pradesh_VIZIANAGARAM": {
+        "state": "Andhra Pradesh",
+        "district": "VIZIANAGARAM",
+        "historical_rain": [
+            337.5,
+            77.0,
+            3.0
+        ],
+        "historical_gw": [
+            -1.8556581845238096,
+            -10.919738636363636,
+            -10.6865
+        ]
+    },
+    "Assam_BONGAIGAON": {
+        "state": "Assam",
+        "district": "BONGAIGAON",
+        "historical_rain": [
+            444.4,
+            383.4,
+            316.4
+        ],
+        "historical_gw": [
+            -10.450983870967741,
+            -9.965833333333334,
+            -9.310459677419356
+        ]
+    },
+    "Assam_DHUBRI": {
+        "state": "Assam",
+        "district": "DHUBRI",
+        "historical_rain": [
+            59.9,
+            0.0,
+            388.5
+        ],
+        "historical_gw": [
+            -5.950845238095239,
+            -3.83175,
+            -4.589821875
+        ]
+    },
+    "Assam_JORHAT": {
+        "state": "Assam",
+        "district": "JORHAT",
+        "historical_rain": [
+            518.7,
+            377.40000000000003,
+            374.8
+        ],
+        "historical_gw": [
+            -3.0050822580645162,
+            -3.1069761904761903,
+            -2.6175416666666664
+        ]
+    },
+    "Assam_KAMRUP": {
+        "state": "Assam",
+        "district": "KAMRUP",
+        "historical_rain": [
+            560.1,
+            174.6,
+            107.19999999999999
+        ],
+        "historical_gw": [
+            -4.305806451612903,
+            -4.217357142857144,
+            -3.942227777777778
+        ]
+    },
+    "Assam_NAGAON": {
+        "state": "Assam",
+        "district": "NAGAON",
+        "historical_rain": [
+            19.8,
+            0.0,
+            0.0
+        ],
+        "historical_gw": [
+            -5.159950980392157,
+            -5.024166666666667,
+            -4.26125
+        ]
+    },
+    "Assam_SONITPUR": {
+        "state": "Assam",
+        "district": "SONITPUR",
+        "historical_rain": [
+            0.0,
+            0.0,
+            66.4
+        ],
+        "historical_gw": [
+            -6.7925,
+            -5.768750000000001,
+            -5.743125
+        ]
+    },
+    "Bihar_AURANGABAD": {
+        "state": "Bihar",
+        "district": "AURANGABAD",
+        "historical_rain": [
+            15.8,
+            17.5,
+            0.0
+        ],
+        "historical_gw": [
+            -5.920859375,
+            -6.432270833333334,
+            -6.124499999999999
+        ]
+    },
+    "Bihar_BEGUSARAI": {
+        "state": "Bihar",
+        "district": "BEGUSARAI",
+        "historical_rain": [
+            52.0,
+            0.0,
+            0.0
+        ],
+        "historical_gw": [
+            -5.899703125,
+            -6.101583333333333,
+            -6.49925
+        ]
+    },
+    "Bihar_BHAGALPUR": {
+        "state": "Bihar",
+        "district": "BHAGALPUR",
+        "historical_rain": [
+            101.8,
+            131.20000000000002,
+            12.2
+        ],
+        "historical_gw": [
+            -5.965387096774193,
+            -4.07725,
+            -3.2143541666666664
+        ]
+    },
+    "Bihar_BUXAR": {
+        "state": "Bihar",
+        "district": "BUXAR",
+        "historical_rain": [
+            130.7,
+            362.3,
+            18.2
+        ],
+        "historical_gw": [
+            -6.022933410138249,
+            -4.291363440860215,
+            -3.1613333333333333
+        ]
+    },
+    "Bihar_KATIHAR": {
+        "state": "Bihar",
+        "district": "KATIHAR",
+        "historical_rain": [
+            72.19999999999999,
+            3.4,
+            0.0
+        ],
+        "historical_gw": [
+            -5.330994047619048,
+            -5.559287037037037,
+            -5.420572916666667
+        ]
+    },
+    "Bihar_PATNA": {
+        "state": "Bihar",
+        "district": "PATNA",
+        "historical_rain": [
+            218.0,
+            255.5,
+            0.0
+        ],
+        "historical_gw": [
+            2.0294569892473135,
+            -10.068064516129033,
+            -9.252854166666667
+        ]
+    },
+    "Bihar_ROHTAS": {
+        "state": "Bihar",
+        "district": "ROHTAS",
+        "historical_rain": [
+            329.6,
+            308.0,
+            41.2
+        ],
+        "historical_gw": [
+            -4.000231182795699,
+            -1.9669516129032258,
+            -2.1677291666666667
+        ]
+    },
+    "Chhattisgarh_BASTAR": {
+        "state": "Chhattisgarh",
+        "district": "BASTAR",
+        "historical_rain": [
+            344.6,
+            101.2,
+            26.2
+        ],
+        "historical_gw": [
+            -7.234382352941176,
+            -8.267314814814815,
+            -3.9530555555555558
+        ]
+    },
+    "Chhattisgarh_BILASPUR": {
+        "state": "Chhattisgarh",
+        "district": "BILASPUR",
+        "historical_rain": [
+            300.0,
+            208.9,
+            15.2
+        ],
+        "historical_gw": [
+            -15.616461866359447,
+            -2.6100261904761903,
+            -1.1905833333333333
+        ]
+    },
+    "Chhattisgarh_DHAMTARI": {
+        "state": "Chhattisgarh",
+        "district": "DHAMTARI",
+        "historical_rain": [
+            1050.0,
+            26.0,
+            51.5
+        ],
+        "historical_gw": [
+            -11.474584848484849,
+            -10.69272673992674,
+            -5.8185
+        ]
+    },
+    "Chhattisgarh_DURG": {
+        "state": "Chhattisgarh",
+        "district": "DURG",
+        "historical_rain": [
+            681.8,
+            296.8,
+            90.8
+        ],
+        "historical_gw": [
+            -3.790505376344086,
+            -2.515255376344086,
+            -1.5910208333333333
+        ]
+    },
+    "Chhattisgarh_KANKER": {
+        "state": "Chhattisgarh",
+        "district": "KANKER",
+        "historical_rain": [
+            0.0,
+            0.0,
+            12.2
+        ],
+        "historical_gw": [
+            -8.601428571428572,
+            -8.5675,
+            -7.780833333333334
+        ]
+    },
+    "Chhattisgarh_KORBA": {
+        "state": "Chhattisgarh",
+        "district": "KORBA",
+        "historical_rain": [
+            256.4,
+            746.6,
+            146.8
+        ],
+        "historical_gw": [
+            -2.336066666666667,
+            -4.243218390804597,
+            -3.0362222222222224
+        ]
+    },
+    "Chhattisgarh_KORIYA": {
+        "state": "Chhattisgarh",
+        "district": "KORIYA",
+        "historical_rain": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "historical_gw": [
+            -19.064305555555556,
+            -20.350375,
+            -21.0535
+        ]
+    },
+    "Chhattisgarh_MAHASAMUND": {
+        "state": "Chhattisgarh",
+        "district": "MAHASAMUND",
+        "historical_rain": [
+            292.8,
+            46.800000000000004,
+            1.5
+        ],
+        "historical_gw": [
+            -5.691376811594203,
+            -2.1625,
+            -3.04
+        ]
+    },
+    "Chhattisgarh_RAIGARH": {
+        "state": "Chhattisgarh",
+        "district": "RAIGARH",
+        "historical_rain": [
+            0.0,
+            5.3,
+            0.0
+        ],
+        "historical_gw": [
+            -10.821333333333333,
+            -15.524472222222222,
+            -24.981875000000002
+        ]
+    },
+    "Chhattisgarh_RAIPUR": {
+        "state": "Chhattisgarh",
+        "district": "RAIPUR",
+        "historical_rain": [
+            1184.4,
+            220.8,
+            47.599999999999994
+        ],
+        "historical_gw": [
+            -2.4759029185867893,
+            -1.8360376344086022,
+            -1.6453541666666667
+        ]
+    },
+    "Goa_NORTH GOA": {
+        "state": "Goa",
+        "district": "NORTH GOA",
+        "historical_rain": [
+            996.2,
+            1354.7,
+            0.0
+        ],
+        "historical_gw": [
+            -2.7317283950617286,
+            -1.730576923076923,
+            -0.68
+        ]
+    },
+    "Gujarat_Ahmedabad": {
+        "state": "Gujarat",
+        "district": "Ahmedabad",
+        "historical_rain": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "historical_gw": [
+            -22.317,
+            -22.758795454545453,
+            -21.90359090909091
+        ]
+    },
+    "Gujarat_Anand": {
+        "state": "Gujarat",
+        "district": "Anand",
+        "historical_rain": [
+            0.0,
+            71.6,
+            80.0
+        ],
+        "historical_gw": [
+            -33.941349816849815,
+            -49.594027777777775,
+            -50.04625
+        ]
+    },
+    "Gujarat_Banaskantha": {
+        "state": "Gujarat",
+        "district": "Banaskantha",
+        "historical_rain": [
+            0.0,
+            21.0,
+            33.4
+        ],
+        "historical_gw": [
+            -91.76185,
+            -97.96440823412699,
+            -81.19761243386243
+        ]
+    },
+    "Gujarat_Bharuch": {
+        "state": "Gujarat",
+        "district": "Bharuch",
+        "historical_rain": [
+            478.4,
+            218.8,
+            0.0
+        ],
+        "historical_gw": [
+            -3.4176464285714285,
+            -1.722829081632653,
+            -1.66
+        ]
+    },
+    "Gujarat_Bhavnagar": {
+        "state": "Gujarat",
+        "district": "Bhavnagar",
+        "historical_rain": [
+            0.0,
+            630.0,
+            30.0
+        ],
+        "historical_gw": [
+            -13.20790322580645,
+            -13.018690476190475,
+            -12.270416666666668
+        ]
+    },
+    "Gujarat_Gandhinagar": {
+        "state": "Gujarat",
+        "district": "Gandhinagar",
+        "historical_rain": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "historical_gw": [
+            -75.28423076923077,
+            -75.581875,
+            -75.855
+        ]
+    },
+    "Gujarat_Gir Somnath": {
+        "state": "Gujarat",
+        "district": "Gir Somnath",
+        "historical_rain": [
+            0.0,
+            53.6,
+            0.0
+        ],
+        "historical_gw": [
+            -142.53351415343917,
+            -136.97191936813186,
+            -156.23535714285714
+        ]
+    },
+    "Gujarat_Kheda": {
+        "state": "Gujarat",
+        "district": "Kheda",
+        "historical_rain": [
+            0.0,
+            80.2,
+            0.0
+        ],
+        "historical_gw": [
+            -119.77403174603175,
+            -80.67580612244899,
+            -5.07
+        ]
+    },
+    "Gujarat_Patan": {
+        "state": "Gujarat",
+        "district": "Patan",
+        "historical_rain": [
+            10.0,
+            77.0,
+            0.0
+        ],
+        "historical_gw": [
+            -41.541744927536236,
+            -35.77166666666667,
+            -37.85125
+        ]
+    },
+    "Gujarat_Rajkot": {
+        "state": "Gujarat",
+        "district": "Rajkot",
+        "historical_rain": [
+            206.39999999999998,
+            222.0,
+            0.0
+        ],
+        "historical_gw": [
+            -2.4790530303030303,
+            -2.5587254901960783,
+            -1.7275
+        ]
+    },
+    "Gujarat_Surat": {
+        "state": "Gujarat",
+        "district": "Surat",
+        "historical_rain": [
+            123.8,
+            0.0,
+            54.599999999999994
+        ],
+        "historical_gw": [
+            -7.033214285714286,
+            -7.24,
+            -2.214375
+        ]
+    },
+    "Gujarat_Vadodara": {
+        "state": "Gujarat",
+        "district": "Vadodara",
+        "historical_rain": [
+            337.5,
+            33.2,
+            0.0
+        ],
+        "historical_gw": [
+            -10.516141625615763,
+            -4.293494897959183,
+            -3.0075
+        ]
+    },
+    "Haryana_FARIDABAD": {
+        "state": "Haryana",
+        "district": "FARIDABAD",
+        "historical_rain": [
+            10.5,
+            25.4,
+            23.999999999999996
+        ],
+        "historical_gw": [
+            -70.11300128205129,
+            -46.749607142857144,
+            -32.358964285714286
+        ]
+    },
+    "Haryana_JHAJJAR": {
+        "state": "Haryana",
+        "district": "JHAJJAR",
+        "historical_rain": [
+            496.0,
+            456.8,
+            213.0
+        ],
+        "historical_gw": [
+            -3.7842822580645166,
+            -0.6141370967741936,
+            -0.311625
+        ]
+    },
+    "Haryana_KARNAL": {
+        "state": "Haryana",
+        "district": "KARNAL",
+        "historical_rain": [
+            0.0,
+            145.5,
+            0.0
+        ],
+        "historical_gw": [
+            6.56846093073593,
+            -10.875787037037036,
+            -13.5095
+        ]
+    },
+    "Haryana_Palwal": {
+        "state": "Haryana",
+        "district": "Palwal",
+        "historical_rain": [
+            447.6,
+            195.4,
+            87.0
+        ],
+        "historical_gw": [
+            -14.284766129032258,
+            -7.099862903225807,
+            -4.8705
+        ]
+    },
+    "Haryana_REWARI": {
+        "state": "Haryana",
+        "district": "REWARI",
+        "historical_rain": [
+            35.2,
+            189.4,
+            29.0
+        ],
+        "historical_gw": [
+            -17.448766666666664,
+            -17.164362903225804,
+            -16.900264705882353
+        ]
+    },
+    "Haryana_YAMUNANAGAR": {
+        "state": "Haryana",
+        "district": "YAMUNANAGAR",
+        "historical_rain": [
+            135.2,
+            287.6,
+            85.8
+        ],
+        "historical_gw": [
+            -17.17667741935484,
+            -12.910120967741936,
+            -10.843291666666666
+        ]
+    },
+    "Jharkhand_BOKARO": {
+        "state": "Jharkhand",
+        "district": "BOKARO",
+        "historical_rain": [
+            956.4,
+            284.0,
+            21.2
+        ],
+        "historical_gw": [
+            -5.963075268817204,
+            -5.769891304347826,
+            -5.561875
+        ]
+    },
+    "Jharkhand_DEOGHAR": {
+        "state": "Jharkhand",
+        "district": "DEOGHAR",
+        "historical_rain": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "historical_gw": [
+            -10.785227272727273,
+            -10.902763157894737,
+            -11.07125
+        ]
+    },
+    "Jharkhand_RAMGARH": {
+        "state": "Jharkhand",
+        "district": "RAMGARH",
+        "historical_rain": [
+            76.8,
+            638.6,
+            298.8
+        ],
+        "historical_gw": [
+            -40.457559677419354,
+            -40.446075,
+            -38.7803863671275
+        ]
+    },
+    "Jharkhand_RANCHI": {
+        "state": "Jharkhand",
+        "district": "RANCHI",
+        "historical_rain": [
+            708.0,
+            319.0,
+            0.0
+        ],
+        "historical_gw": [
+            -10.98575,
+            -4.305132857142857,
+            1.0
+        ]
+    },
+    "Karnataka_Ballari": {
+        "state": "Karnataka",
+        "district": "Ballari",
+        "historical_rain": [
+            151.5,
+            182.2,
+            28.4
+        ],
+        "historical_gw": [
+            -8.223629032258065,
+            -7.388870967741935,
+            -4.515833333333333
+        ]
+    },
+    "Karnataka_Bidar": {
+        "state": "Karnataka",
+        "district": "Bidar",
+        "historical_rain": [
+            104.4,
+            136.0,
+            8.4
+        ],
+        "historical_gw": [
+            -14.002177419354839,
+            -12.880833333333333,
+            -10.880625
+        ]
+    },
+    "Karnataka_Chikkamagaluru": {
+        "state": "Karnataka",
+        "district": "Chikkamagaluru",
+        "historical_rain": [
+            4.8,
+            0.0,
+            0.0
+        ],
+        "historical_gw": [
+            -2.4690833333333333,
+            -1.5479761904761904,
+            -1.4525
+        ]
+    },
+    "Karnataka_Chitradurga": {
+        "state": "Karnataka",
+        "district": "Chitradurga",
+        "historical_rain": [
+            14.399999999999999,
+            213.79999999999998,
+            0.0
+        ],
+        "historical_gw": [
+            -3.070357142857143,
+            -2.961904761904762,
+            -2.9141666666666666
+        ]
+    },
+    "Karnataka_Davanagere": {
+        "state": "Karnataka",
+        "district": "Davanagere",
+        "historical_rain": [
+            249.0,
+            203.8,
+            58.0
+        ],
+        "historical_gw": [
+            -14.141913580246912,
+            -14.473749999999999,
+            -11.432954545454546
+        ]
+    },
+    "Karnataka_Hassan": {
+        "state": "Karnataka",
+        "district": "Hassan",
+        "historical_rain": [
+            165.1,
+            2190.3,
+            461.0
+        ],
+        "historical_gw": [
+            -2.82625,
+            -3.1327777777777777,
+            -3.135
+        ]
+    },
+    "Karnataka_Haveri": {
+        "state": "Karnataka",
+        "district": "Haveri",
+        "historical_rain": [
+            186.8,
+            84.6,
+            7.0
+        ],
+        "historical_gw": [
+            -22.568613888888887,
+            -21.334180272108842,
+            -20.444166666666664
+        ]
+    },
+    "Karnataka_Mandya": {
+        "state": "Karnataka",
+        "district": "Mandya",
+        "historical_rain": [
+            283.3,
+            4.0,
+            0.0
+        ],
+        "historical_gw": [
+            -13.407861607142857,
+            -14.320833333333333,
+            -12.41375
+        ]
+    },
+    "Karnataka_Raichur": {
+        "state": "Karnataka",
+        "district": "Raichur",
+        "historical_rain": [
+            146.79999999999998,
+            177.8,
+            6.8
+        ],
+        "historical_gw": [
+            -3.0638709677419356,
+            -2.9887579365079366,
+            -2.83
+        ]
+    },
+    "Karnataka_Shivamogga": {
+        "state": "Karnataka",
+        "district": "Shivamogga",
+        "historical_rain": [
+            639.1,
+            126.85,
+            18.4
+        ],
+        "historical_gw": [
+            -2.551293103448276,
+            -2.353214285714286,
+            -2.106666666666667
+        ]
+    },
+    "Karnataka_Udupi": {
+        "state": "Karnataka",
+        "district": "Udupi",
+        "historical_rain": [
+            1601.95,
+            829.8,
+            96.4
+        ],
+        "historical_gw": [
+            -3.096774193548387,
+            -3.18491935483871,
+            -3.074
+        ]
+    },
+    "Kerala_ERNAKULAM": {
+        "state": "Kerala",
+        "district": "ERNAKULAM",
+        "historical_rain": [
+            1541.6,
+            134.0,
+            28.0
+        ],
+        "historical_gw": [
+            -6.712394230769231,
+            -6.520648148148148,
+            -6.540625
+        ]
+    },
+    "Kerala_KANNUR": {
+        "state": "Kerala",
+        "district": "KANNUR",
+        "historical_rain": [
+            26.0,
+            67.6,
+            1771.6
+        ],
+        "historical_gw": [
+            -5.087013248847927,
+            -5.939666666666667,
+            -4.3325000000000005
+        ]
+    },
+    "Kerala_KASARAGOD": {
+        "state": "Kerala",
+        "district": "KASARAGOD",
+        "historical_rain": [
+            1192.4,
+            417.4,
+            108.8
+        ],
+        "historical_gw": [
+            -3.330483870967742,
+            -4.47425,
+            -3.5235
+        ]
+    },
+    "Kerala_KOTTAYAM": {
+        "state": "Kerala",
+        "district": "KOTTAYAM",
+        "historical_rain": [
+            499.2,
+            700.9,
+            302.3
+        ],
+        "historical_gw": [
+            -4.6210576923076925,
+            -6.137866666666667,
+            -6.1439666666666675
+        ]
+    },
+    "Kerala_KOZHIKODE": {
+        "state": "Kerala",
+        "district": "KOZHIKODE",
+        "historical_rain": [
+            668.6,
+            1471.4,
+            640.8
+        ],
+        "historical_gw": [
+            -7.069731481481481,
+            -7.098333333333333,
+            -7.1034
+        ]
+    },
+    "Kerala_Kollam": {
+        "state": "Kerala",
+        "district": "Kollam",
+        "historical_rain": [
+            255.6,
+            205.0,
+            20.599999999999998
+        ],
+        "historical_gw": [
+            -16.059241935483872,
+            -16.086258064516127,
+            -16.38975
+        ]
+    },
+    "Kerala_MALAPPURAM": {
+        "state": "Kerala",
+        "district": "MALAPPURAM",
+        "historical_rain": [
+            981.0,
+            411.6,
+            56.400000000000006
+        ],
+        "historical_gw": [
+            -6.98475806451613,
+            -8.195645161290322,
+            -8.5015
+        ]
+    },
+    "Kerala_PALAKKAD": {
+        "state": "Kerala",
+        "district": "PALAKKAD",
+        "historical_rain": [
+            405.0,
+            209.8,
+            51.400000000000006
+        ],
+        "historical_gw": [
+            -3.4451612903225803,
+            -3.607177419354839,
+            -3.535
+        ]
+    },
+    "Kerala_THIRUVANANTHAPURAM": {
+        "state": "Kerala",
+        "district": "THIRUVANANTHAPURAM",
+        "historical_rain": [
+            230.8,
+            214.2,
+            65.6
+        ],
+        "historical_gw": [
+            -14.559203703703703,
+            -10.672433333333334,
+            -10.676366666666667
+        ]
+    },
+    "Kerala_THRISSUR": {
+        "state": "Kerala",
+        "district": "THRISSUR",
+        "historical_rain": [
+            555.8,
+            471.8,
+            42.6
+        ],
+        "historical_gw": [
+            -6.285,
+            -6.373306451612903,
+            -6.8095
+        ]
+    },
+    "Madhya Pradesh_BALAGHAT": {
+        "state": "Madhya Pradesh",
+        "district": "BALAGHAT",
+        "historical_rain": [
+            468.4,
+            131.2,
+            33.0
+        ],
+        "historical_gw": [
+            -6.0780913978494615,
+            -2.6461827956989246,
+            -1.6663000000000001
+        ]
+    },
+    "Madhya Pradesh_BHIND": {
+        "state": "Madhya Pradesh",
+        "district": "BHIND",
+        "historical_rain": [
+            0.0,
+            238.60000000000002,
+            356.8
+        ],
+        "historical_gw": [
+            -2.2694166666666664,
+            1.0,
+            1.0
+        ]
+    },
+    "Madhya Pradesh_CHHATARPUR": {
+        "state": "Madhya Pradesh",
+        "district": "CHHATARPUR",
+        "historical_rain": [
+            1062.8,
+            360.4,
+            159.4
+        ],
+        "historical_gw": [
+            -3.2956281105990786,
+            -2.1742043394777264,
+            -2.26785
+        ]
+    },
+    "Madhya Pradesh_CHHINDWARA": {
+        "state": "Madhya Pradesh",
+        "district": "CHHINDWARA",
+        "historical_rain": [
+            667.6,
+            410.8,
+            39.8
+        ],
+        "historical_gw": [
+            -19.22,
+            -18.556532258064514,
+            -16.05
+        ]
+    },
+    "Madhya Pradesh_DAMOH": {
+        "state": "Madhya Pradesh",
+        "district": "DAMOH",
+        "historical_rain": [
+            913.2,
+            224.8,
+            101.4
+        ],
+        "historical_gw": [
+            -8.21502688172043,
+            -7.864944444444444,
+            -7.4455
+        ]
+    },
+    "Madhya Pradesh_DATIA": {
+        "state": "Madhya Pradesh",
+        "district": "DATIA",
+        "historical_rain": [
+            885.6,
+            106.8,
+            171.0
+        ],
+        "historical_gw": [
+            -3.3733548387096772,
+            -1.3892944444444444,
+            -0.8159000000000001
+        ]
+    },
+    "Madhya Pradesh_DEWAS": {
+        "state": "Madhya Pradesh",
+        "district": "DEWAS",
+        "historical_rain": [
+            54.0,
+            275.6,
+            13.1
+        ],
+        "historical_gw": [
+            -26.49324074074074,
+            -26.630357142857143,
+            -24.526875
+        ]
+    },
+    "Madhya Pradesh_DHAR": {
+        "state": "Madhya Pradesh",
+        "district": "DHAR",
+        "historical_rain": [
+            263.6,
+            261.2,
+            51.599999999999994
+        ],
+        "historical_gw": [
+            -4.448316705069124,
+            -3.9682523809523813,
+            1.12
+        ]
+    },
+    "Madhya Pradesh_GUNA": {
+        "state": "Madhya Pradesh",
+        "district": "GUNA",
+        "historical_rain": [
+            652.6,
+            101.4,
+            300.2
+        ],
+        "historical_gw": [
+            -16.72632258064516,
+            -8.920220967741937,
+            -4.9223
+        ]
+    },
+    "Madhya Pradesh_GWALIOR": {
+        "state": "Madhya Pradesh",
+        "district": "GWALIOR",
+        "historical_rain": [
+            652.7,
+            132.9,
+            151.8
+        ],
+        "historical_gw": [
+            -15.5714,
+            -9.239033870967742,
+            -8.5317
+        ]
+    },
+    "Madhya Pradesh_INDORE": {
+        "state": "Madhya Pradesh",
+        "district": "INDORE",
+        "historical_rain": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "historical_gw": [
+            -20.955642857142855,
+            -21.721688888888888,
+            -21.835
+        ]
+    },
+    "Madhya Pradesh_JABALPUR": {
+        "state": "Madhya Pradesh",
+        "district": "JABALPUR",
+        "historical_rain": [
+            2439.0,
+            9.5,
+            0.0
+        ],
+        "historical_gw": [
+            -4.342008241758242,
+            -4.814444444444445,
+            -5.67875
+        ]
+    },
+    "Madhya Pradesh_KATNI": {
+        "state": "Madhya Pradesh",
+        "district": "KATNI",
+        "historical_rain": [
+            369.8,
+            197.0,
+            41.199999999999996
+        ],
+        "historical_gw": [
+            -9.05967741935484,
+            -3.6273118279569894,
+            -3.744166666666667
+        ]
+    },
+    "Madhya Pradesh_Khandwa": {
+        "state": "Madhya Pradesh",
+        "district": "Khandwa",
+        "historical_rain": [
+            217.2,
+            324.4,
+            50.0
+        ],
+        "historical_gw": [
+            -3.8945967741935483,
+            -3.2344623655913978,
+            -0.8220000000000001
+        ]
+    },
+    "Madhya Pradesh_Khargone": {
+        "state": "Madhya Pradesh",
+        "district": "Khargone",
+        "historical_rain": [
+            143.20000000000002,
+            123.84,
+            63.0
+        ],
+        "historical_gw": [
+            -18.67975430107527,
+            -16.599287936507938,
+            -16.741229166666667
+        ]
+    },
+    "Madhya Pradesh_MANDSAUR": {
+        "state": "Madhya Pradesh",
+        "district": "MANDSAUR",
+        "historical_rain": [
+            0.0,
+            21.4,
+            0.0
+        ],
+        "historical_gw": [
+            -6.85,
+            -5.6825,
+            -2.285
+        ]
+    },
+    "Madhya Pradesh_RATLAM": {
+        "state": "Madhya Pradesh",
+        "district": "RATLAM",
+        "historical_rain": [
+            151.0,
+            242.1,
+            29.0
+        ],
+        "historical_gw": [
+            -22.28700806451613,
+            -19.42028448275862,
+            -16.54613888888889
+        ]
+    },
+    "Madhya Pradesh_REWA": {
+        "state": "Madhya Pradesh",
+        "district": "REWA",
+        "historical_rain": [
+            226.2,
+            128.2,
+            0.0
+        ],
+        "historical_gw": [
+            -3.065483870967742,
+            -1.3468778801843317,
+            -1.13875
+        ]
+    },
+    "Madhya Pradesh_SAGAR": {
+        "state": "Madhya Pradesh",
+        "district": "SAGAR",
+        "historical_rain": [
+            562.2,
+            171.6,
+            51.4
+        ],
+        "historical_gw": [
+            -34.260952995391705,
+            -2.8352903225806454,
+            -2.73775
+        ]
+    },
+    "Madhya Pradesh_SATNA": {
+        "state": "Madhya Pradesh",
+        "district": "SATNA",
+        "historical_rain": [
+            479.6,
+            159.0,
+            70.0
+        ],
+        "historical_gw": [
+            -9.58391935483871,
+            16.430572580645162,
+            -8.0376875
+        ]
+    },
+    "Madhya Pradesh_SEHORE": {
+        "state": "Madhya Pradesh",
+        "district": "SEHORE",
+        "historical_rain": [
+            139.2,
+            2.0,
+            0.0
+        ],
+        "historical_gw": [
+            -22.002727272727274,
+            -14.878499999999999,
+            -7.991250000000001
+        ]
+    },
+    "Madhya Pradesh_SEONI": {
+        "state": "Madhya Pradesh",
+        "district": "SEONI",
+        "historical_rain": [
+            446.5,
+            149.2,
+            65.2
+        ],
+        "historical_gw": [
+            -3.332258064516129,
+            -2.144543010752688,
+            -1.5805
+        ]
+    },
+    "Madhya Pradesh_SHAHDOL": {
+        "state": "Madhya Pradesh",
+        "district": "SHAHDOL",
+        "historical_rain": [
+            2363.5,
+            1018.5,
+            0.0
+        ],
+        "historical_gw": [
+            -9.655872767857142,
+            -10.587110000000001,
+            -9.905833333333334
+        ]
+    },
+    "Madhya Pradesh_SHIVPURI": {
+        "state": "Madhya Pradesh",
+        "district": "SHIVPURI",
+        "historical_rain": [
+            1327.8999999999999,
+            313.8,
+            100.0
+        ],
+        "historical_gw": [
+            -13.661122222222222,
+            -11.594524193548388,
+            -9.765708333333333
+        ]
+    },
+    "Madhya Pradesh_SINGRAULI": {
+        "state": "Madhya Pradesh",
+        "district": "SINGRAULI",
+        "historical_rain": [
+            342.0,
+            232.2,
+            32.2
+        ],
+        "historical_gw": [
+            -10.114032258064517,
+            -8.02782258064516,
+            -6.714499999999999
+        ]
+    },
+    "Madhya Pradesh_UJJAIN": {
+        "state": "Madhya Pradesh",
+        "district": "UJJAIN",
+        "historical_rain": [
+            411.59999999999997,
+            350.8,
+            0.0
+        ],
+        "historical_gw": [
+            -27.989617816091958,
+            -27.26737962962963,
+            -26.36225
+        ]
+    },
+    "Madhya Pradesh_VIDISHA": {
+        "state": "Madhya Pradesh",
+        "district": "VIDISHA",
+        "historical_rain": [
+            471.6,
+            206.2,
+            80.2
+        ],
+        "historical_gw": [
+            -7.97233870967742,
+            -2.5336129032258063,
+            4.6129999999999995
+        ]
+    },
+    "Maharashtra_Akola": {
+        "state": "Maharashtra",
+        "district": "Akola",
+        "historical_rain": [
+            201.2,
+            115.2,
+            0.0
+        ],
+        "historical_gw": [
+            -1.3053333333333332,
+            -2.5483333333333333,
+            -1.656375
+        ]
+    },
+    "Maharashtra_Amravati": {
+        "state": "Maharashtra",
+        "district": "Amravati",
+        "historical_rain": [
+            560.0,
+            566.0,
+            174.0
+        ],
+        "historical_gw": [
+            -8.370951612903227,
+            -3.7844059139784942,
+            -2.2718499999999997
+        ]
+    },
+    "Maharashtra_Aurangabad": {
+        "state": "Maharashtra",
+        "district": "Aurangabad",
+        "historical_rain": [
+            94.0,
+            153.0,
+            4.4
+        ],
+        "historical_gw": [
+            -4.018225806451613,
+            -2.7485256410256413,
+            -1.51
+        ]
+    },
+    "Maharashtra_Beed": {
+        "state": "Maharashtra",
+        "district": "Beed",
+        "historical_rain": [
+            283.2,
+            240.0,
+            16.0
+        ],
+        "historical_gw": [
+            -7.909034090909091,
+            -5.686246212121213,
+            -4.49775
+        ]
+    },
+    "Maharashtra_Bhandara": {
+        "state": "Maharashtra",
+        "district": "Bhandara",
+        "historical_rain": [
+            519.0,
+            251.2,
+            28.599999999999998
+        ],
+        "historical_gw": [
+            1.0,
+            -0.4941612903225806,
+            -3.2424999999999997
+        ]
+    },
+    "Maharashtra_Chandrapur": {
+        "state": "Maharashtra",
+        "district": "Chandrapur",
+        "historical_rain": [
+            29.1,
+            107.5,
+            49.800000000000004
+        ],
+        "historical_gw": [
+            -5.0121227465986395,
+            -4.598457954545455,
+            -4.996875
+        ]
+    },
+    "Maharashtra_Gondia": {
+        "state": "Maharashtra",
+        "district": "Gondia",
+        "historical_rain": [
+            628.6,
+            307.8,
+            56.4
+        ],
+        "historical_gw": [
+            -4.967661290322581,
+            -4.621774193548387,
+            -4.6335
+        ]
+    },
+    "Maharashtra_Kolhapur": {
+        "state": "Maharashtra",
+        "district": "Kolhapur",
+        "historical_rain": [
+            1980.0,
+            1210.0,
+            106.0
+        ],
+        "historical_gw": [
+            -20.269459677419356,
+            -19.007827956989246,
+            -18.38915
+        ]
+    },
+    "Maharashtra_Nagpur": {
+        "state": "Maharashtra",
+        "district": "Nagpur",
+        "historical_rain": [
+            999.2,
+            446.8,
+            176.0
+        ],
+        "historical_gw": [
+            -8.107483870967743,
+            -5.692467741935483,
+            -2.5776999999999997
+        ]
+    },
+    "Maharashtra_Nanded": {
+        "state": "Maharashtra",
+        "district": "Nanded",
+        "historical_rain": [
+            2.4,
+            12.8,
+            27.2
+        ],
+        "historical_gw": [
+            -13.001994791666666,
+            -10.808708333333334,
+            -10.979571428571429
+        ]
+    },
+    "Maharashtra_Nandurbar": {
+        "state": "Maharashtra",
+        "district": "Nandurbar",
+        "historical_rain": [
+            0.0,
+            0.0,
+            10.2
+        ],
+        "historical_gw": [
+            -41.26553333333333,
+            -42.620000000000005,
+            -16.863214285714285
+        ]
+    },
+    "Maharashtra_Nashik": {
+        "state": "Maharashtra",
+        "district": "Nashik",
+        "historical_rain": [
+            0.0,
+            22.4,
+            13.2
+        ],
+        "historical_gw": [
+            -9.7175,
+            -9.313805555555556,
+            -7.808888888888889
+        ]
+    },
+    "Maharashtra_Parbhani": {
+        "state": "Maharashtra",
+        "district": "Parbhani",
+        "historical_rain": [
+            232.6,
+            172.0,
+            10.0
+        ],
+        "historical_gw": [
+            -9.581717741935485,
+            -9.355193181818182,
+            -9.092375
+        ]
+    },
+    "Maharashtra_Pune": {
+        "state": "Maharashtra",
+        "district": "Pune",
+        "historical_rain": [
+            39.6,
+            96.0,
+            0.0
+        ],
+        "historical_gw": [
+            -2.4086770833333335,
+            -2.8731,
+            -3.125833333333333
+        ]
+    },
+    "Maharashtra_Satara": {
+        "state": "Maharashtra",
+        "district": "Satara",
+        "historical_rain": [
+            63.800000000000004,
+            157.0,
+            8.6
+        ],
+        "historical_gw": [
+            -9.097489583333333,
+            -10.123700000000001,
+            -9.1464
+        ]
+    },
+    "Maharashtra_Solapur": {
+        "state": "Maharashtra",
+        "district": "Solapur",
+        "historical_rain": [
+            31.5,
+            12.0,
+            9.0
+        ],
+        "historical_gw": [
+            -8.35095238095238,
+            -6.75835,
+            -4.775375
+        ]
+    },
+    "Maharashtra_Wardha": {
+        "state": "Maharashtra",
+        "district": "Wardha",
+        "historical_rain": [
+            574.0,
+            207.6,
+            25.200000000000003
+        ],
+        "historical_gw": [
+            -7.639774193548387,
+            -6.223329032258065,
+            -5.522450000000001
+        ]
+    },
+    "Maharashtra_Yavatmal": {
+        "state": "Maharashtra",
+        "district": "Yavatmal",
+        "historical_rain": [
+            370.5,
+            408.6,
+            79.8
+        ],
+        "historical_gw": [
+            -6.40258870967742,
+            -2.6162741935483873,
+            -0.26065
+        ]
+    },
+    "Odisha_BALANGIR": {
+        "state": "Odisha",
+        "district": "BALANGIR",
+        "historical_rain": [
+            484.0,
+            164.6,
+            55.800000000000004
+        ],
+        "historical_gw": [
+            -7.173126651305684,
+            -4.850410256410257,
+            -7.046000000000001
+        ]
+    },
+    "Odisha_CUTTACK": {
+        "state": "Odisha",
+        "district": "CUTTACK",
+        "historical_rain": [
+            152.6,
+            2256.8,
+            144.8
+        ],
+        "historical_gw": [
+            -8.639260176651305,
+            -7.281854838709678,
+            -6.449000000000001
+        ]
+    },
+    "Odisha_GANJAM": {
+        "state": "Odisha",
+        "district": "GANJAM",
+        "historical_rain": [
+            150.5,
+            107.8,
+            26.799999999999997
+        ],
+        "historical_gw": [
+            -5.122578947368421,
+            -5.473222222222223,
+            -1.3685416666666668
+        ]
+    },
+    "Odisha_JHARSUGUDA": {
+        "state": "Odisha",
+        "district": "JHARSUGUDA",
+        "historical_rain": [
+            10.4,
+            13.8,
+            0.0
+        ],
+        "historical_gw": [
+            -8.857126984126984,
+            -9.182143518518519,
+            -8.332277777777778
+        ]
+    },
+    "Odisha_KORAPUT": {
+        "state": "Odisha",
+        "district": "KORAPUT",
+        "historical_rain": [
+            271.5,
+            470.2,
+            48.0
+        ],
+        "historical_gw": [
+            -18.443258333333333,
+            -15.95993817204301,
+            -14.066275
+        ]
+    },
+    "Odisha_PURI": {
+        "state": "Odisha",
+        "district": "PURI",
+        "historical_rain": [
+            337.4,
+            189.4,
+            55.4
+        ],
+        "historical_gw": [
+            -1.9888141025641024,
+            -1.9911866666666667,
+            -1.4808333333333332
+        ]
+    },
+    "Puducherry_Karaikal": {
+        "state": "Puducherry",
+        "district": "Karaikal",
+        "historical_rain": [
+            52.2,
+            55.8,
+            0.0
+        ],
+        "historical_gw": [
+            -16.872242346938776,
+            -15.558706896551724,
+            -15.411249999999999
+        ]
+    },
+    "Puducherry_Puducherry": {
+        "state": "Puducherry",
+        "district": "Puducherry",
+        "historical_rain": [
+            120.0,
+            251.6,
+            0.0
+        ],
+        "historical_gw": [
+            -25.100952380952382,
+            -24.31956896551724,
+            -25.34166666666667
+        ]
+    },
+    "Rajasthan_AJMER": {
+        "state": "Rajasthan",
+        "district": "AJMER",
+        "historical_rain": [
+            731.6,
+            209.2,
+            40.8
+        ],
+        "historical_gw": [
+            -20.934462365591397,
+            -21.43417107583774,
+            -23.07875
+        ]
+    },
+    "Rajasthan_BANSWARA": {
+        "state": "Rajasthan",
+        "district": "BANSWARA",
+        "historical_rain": [
+            0.0,
+            63.0,
+            0.0
+        ],
+        "historical_gw": [
+            -6.366089743589743,
+            -4.00494,
+            -1.95
+        ]
+    },
+    "Rajasthan_BUNDI": {
+        "state": "Rajasthan",
+        "district": "BUNDI",
+        "historical_rain": [
+            105.39999999999999,
+            341.2,
+            47.0
+        ],
+        "historical_gw": [
+            -9.910633333333333,
+            -2.40478,
+            -1.0911111111111111
+        ]
+    },
+    "Rajasthan_CHITTORGARH": {
+        "state": "Rajasthan",
+        "district": "CHITTORGARH",
+        "historical_rain": [
+            0.0,
+            123.0,
+            10.0
+        ],
+        "historical_gw": [
+            -26.477552083333332,
+            -26.076969696969698,
+            -17.92
+        ]
+    },
+    "Rajasthan_DHOLPUR": {
+        "state": "Rajasthan",
+        "district": "DHOLPUR",
+        "historical_rain": [
+            521.0,
+            243.2,
+            153.6
+        ],
+        "historical_gw": [
+            -18.196236559139788,
+            -17.574596774193548,
+            -17.187166666666666
+        ]
+    },
+    "Rajasthan_KARAULI": {
+        "state": "Rajasthan",
+        "district": "KARAULI",
+        "historical_rain": [
+            1084.0,
+            0.0,
+            44.0
+        ],
+        "historical_gw": [
+            -45.03654375,
+            -37.94068055555556,
+            -38.5267
+        ]
+    },
+    "Rajasthan_KOTA": {
+        "state": "Rajasthan",
+        "district": "KOTA",
+        "historical_rain": [
+            9.5,
+            0.0,
+            0.0
+        ],
+        "historical_gw": [
+            -53.30829545454546,
+            -50.1815625,
+            -48.08291666666667
+        ]
+    },
+    "Rajasthan_SAWAI MADHOPUR": {
+        "state": "Rajasthan",
+        "district": "SAWAI MADHOPUR",
+        "historical_rain": [
+            0.0,
+            357.8,
+            120.80000000000001
+        ],
+        "historical_gw": [
+            -4.372713844797178,
+            -3.1422413793103448,
+            -2.25
+        ]
+    },
+    "Rajasthan_TONK": {
+        "state": "Rajasthan",
+        "district": "TONK",
+        "historical_rain": [
+            637.0,
+            297.4,
+            33.0
+        ],
+        "historical_gw": [
+            -1.0481989247311827,
+            -1.1842741935483871,
+            -1.0404166666666668
+        ]
+    },
+    "Rajasthan_UDAIPUR": {
+        "state": "Rajasthan",
+        "district": "UDAIPUR",
+        "historical_rain": [
+            70.0,
+            43.0,
+            0.0
+        ],
+        "historical_gw": [
+            -9.53029,
+            -10.269866666666667,
+            -9.26725
+        ]
+    },
+    "Tamil Nadu_Chennai": {
+        "state": "Tamil Nadu",
+        "district": "Chennai",
+        "historical_rain": [
+            0.0,
+            515.0,
+            0.0
+        ],
+        "historical_gw": [
+            -2.9939583333333335,
+            -3.178166666666667,
+            -3.2
+        ]
+    },
+    "Tamil Nadu_Cuddalore": {
+        "state": "Tamil Nadu",
+        "district": "Cuddalore",
+        "historical_rain": [
+            0.0,
+            70.8,
+            0.0
+        ],
+        "historical_gw": [
+            -36.996412826420894,
+            -37.2709051724138,
+            -37.87314732142857
+        ]
+    },
+    "Tamil Nadu_Erode": {
+        "state": "Tamil Nadu",
+        "district": "Erode",
+        "historical_rain": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "historical_gw": [
+            -4.259879365079365,
+            -0.5269999999999999,
+            -3.915
+        ]
+    },
+    "Tamil Nadu_Kanyakumari": {
+        "state": "Tamil Nadu",
+        "district": "Kanyakumari",
+        "historical_rain": [
+            13.4,
+            15.2,
+            0.0
+        ],
+        "historical_gw": [
+            -13.584973118279569,
+            -13.95782738095238,
+            -14.259583333333333
+        ]
+    },
+    "Tamil Nadu_Krishnagiri": {
+        "state": "Tamil Nadu",
+        "district": "Krishnagiri",
+        "historical_rain": [
+            975.5999999999999,
+            113.19999999999999,
+            144.0
+        ],
+        "historical_gw": [
+            -11.536826923076923,
+            -13.539566176470588,
+            -15.177833333333332
+        ]
+    },
+    "Tamil Nadu_Madurai": {
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "historical_rain": [
+            16.2,
+            0.0,
+            0.0
+        ],
+        "historical_gw": [
+            -7.457734375,
+            -5.807055,
+            -10.655149999999999
+        ]
+    },
+    "Tamil Nadu_Nagapattinam": {
+        "state": "Tamil Nadu",
+        "district": "Nagapattinam",
+        "historical_rain": [
+            15.399999999999999,
+            47.199999999999996,
+            0.0
+        ],
+        "historical_gw": [
+            -13.238194444444444,
+            -13.355138888888888,
+            -13.489711538461538
+        ]
+    },
+    "Tamil Nadu_Namakkal": {
+        "state": "Tamil Nadu",
+        "district": "Namakkal",
+        "historical_rain": [
+            0.0,
+            1414.0,
+            0.0
+        ],
+        "historical_gw": [
+            -2.9466470588235296,
+            -3.5435277777777774,
+            -3.7554999999999996
+        ]
+    },
+    "Tamil Nadu_Ramanathapuram": {
+        "state": "Tamil Nadu",
+        "district": "Ramanathapuram",
+        "historical_rain": [
+            7.8,
+            62.00000000000001,
+            0.0
+        ],
+        "historical_gw": [
+            0.24392857142857144,
+            0.234625,
+            0.200625
+        ]
+    },
+    "Tamil Nadu_Salem": {
+        "state": "Tamil Nadu",
+        "district": "Salem",
+        "historical_rain": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "historical_gw": [
+            -3.5855249999999996,
+            -3.5115,
+            -3.5188
+        ]
+    },
+    "Tamil Nadu_Thanjavur": {
+        "state": "Tamil Nadu",
+        "district": "Thanjavur",
+        "historical_rain": [
+            0.0,
+            157.2,
+            0.0
+        ],
+        "historical_gw": [
+            -23.236424731182794,
+            -18.258494623655913,
+            -15.460000000000003
+        ]
+    },
+    "Tamil Nadu_Theni": {
+        "state": "Tamil Nadu",
+        "district": "Theni",
+        "historical_rain": [
+            0.0,
+            0.1,
+            0.0
+        ],
+        "historical_gw": [
+            -18.75925,
+            -20.166,
+            -12.545
+        ]
+    },
+    "Tamil Nadu_Tiruchirappalli": {
+        "state": "Tamil Nadu",
+        "district": "Tiruchirappalli",
+        "historical_rain": [
+            1640.8,
+            4.0,
+            0.0
+        ],
+        "historical_gw": [
+            -11.142053571428573,
+            -11.86375,
+            -12.3125
+        ]
+    },
+    "Tamil Nadu_Tirunelveli": {
+        "state": "Tamil Nadu",
+        "district": "Tirunelveli",
+        "historical_rain": [
+            0.0,
+            16.0,
+            6.4
+        ],
+        "historical_gw": [
+            -7.184950000000001,
+            -8.584087121212121,
+            -10.539409722222222
+        ]
+    },
+    "Tamil Nadu_Tiruvannamalai": {
+        "state": "Tamil Nadu",
+        "district": "Tiruvannamalai",
+        "historical_rain": [
+            8.399999999999999,
+            75.4,
+            0.0
+        ],
+        "historical_gw": [
+            -5.16695,
+            -5.577405172413793,
+            -6.111916666666666
+        ]
+    },
+    "Tamil Nadu_Vellore": {
+        "state": "Tamil Nadu",
+        "district": "Vellore",
+        "historical_rain": [
+            64.0,
+            271.20000000000005,
+            0.0
+        ],
+        "historical_gw": [
+            -4.737976190476191,
+            -4.645729536746778,
+            -10.647217171717172
+        ]
+    },
+    "Tamil Nadu_Viluppuram": {
+        "state": "Tamil Nadu",
+        "district": "Viluppuram",
+        "historical_rain": [
+            0.0,
+            0.0,
+            28.2
+        ],
+        "historical_gw": [
+            -2.3598571428571424,
+            -3.2456875000000003,
+            -2.617048076923077
+        ]
+    },
+    "Tamil Nadu_Virudhunagar": {
+        "state": "Tamil Nadu",
+        "district": "Virudhunagar",
+        "historical_rain": [
+            0.0,
+            0.0,
+            57.6
+        ],
+        "historical_gw": [
+            -11.721291666666666,
+            -12.594100000000001,
+            -10.31
+        ]
+    },
+    "Telangana_ADILABAD": {
+        "state": "Telangana",
+        "district": "ADILABAD",
+        "historical_rain": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "historical_gw": [
+            -4.12,
+            -5.115909090909091,
+            -5.5725
+        ]
+    },
+    "Telangana_KARIMNAGAR": {
+        "state": "Telangana",
+        "district": "KARIMNAGAR",
+        "historical_rain": [
+            685.2,
+            741.6,
+            79.2
+        ],
+        "historical_gw": [
+            -10.399721236559138,
+            -5.818839285714286,
+            -4.065
+        ]
+    },
+    "Telangana_KHAMMAM": {
+        "state": "Telangana",
+        "district": "KHAMMAM",
+        "historical_rain": [
+            17.2,
+            30.400000000000002,
+            13.6
+        ],
+        "historical_gw": [
+            20.497175925925927,
+            13.946875,
+            24.572499999999998
+        ]
+    },
+    "Telangana_MAHBUBNAGAR": {
+        "state": "Telangana",
+        "district": "MAHBUBNAGAR",
+        "historical_rain": [
+            79.1,
+            0.0,
+            430.0
+        ],
+        "historical_gw": [
+            -16.67103703703704,
+            -15.6205,
+            -15.60502777777778
+        ]
+    },
+    "Telangana_NALGONDA": {
+        "state": "Telangana",
+        "district": "NALGONDA",
+        "historical_rain": [
+            96.0,
+            356.4,
+            18.0
+        ],
+        "historical_gw": [
+            -17.410806451612903,
+            -17.018459293394777,
+            -13.986202380952383
+        ]
+    },
+    "Telangana_NIZAMABAD": {
+        "state": "Telangana",
+        "district": "NIZAMABAD",
+        "historical_rain": [
+            83.2,
+            165.0,
+            22.8
+        ],
+        "historical_gw": [
+            -14.521370967741936,
+            -11.231742424242425,
+            -8.5075
+        ]
+    },
+    "Tripura_WEST TRIPURA": {
+        "state": "Tripura",
+        "district": "WEST TRIPURA",
+        "historical_rain": [
+            332.0,
+            350.8,
+            15.600000000000001
+        ],
+        "historical_gw": [
+            -23.956149425287357,
+            -23.671833333333332,
+            -23.236874999999998
+        ]
+    },
+    "Uttar Pradesh_AGRA": {
+        "state": "Uttar Pradesh",
+        "district": "AGRA",
+        "historical_rain": [
+            3362.5999999999995,
+            0.0,
+            0.0
+        ],
+        "historical_gw": [
+            -27.654696666666666,
+            -27.861375,
+            -26.86675
+        ]
+    },
+    "Uttar Pradesh_ALIGARH": {
+        "state": "Uttar Pradesh",
+        "district": "ALIGARH",
+        "historical_rain": [
+            443.6,
+            331.2,
+            176.0
+        ],
+        "historical_gw": [
+            -29.02248920890937,
+            -28.380455996472662,
+            -28.279916666666665
+        ]
+    },
+    "Uttar Pradesh_AMBEDKAR NAGAR": {
+        "state": "Uttar Pradesh",
+        "district": "AMBEDKAR NAGAR",
+        "historical_rain": [
+            374.0,
+            350.0,
+            48.8
+        ],
+        "historical_gw": [
+            -6.9722580645161285,
+            -6.561935483870967,
+            -6.6625
+        ]
+    },
+    "Uttar Pradesh_AZAMGARH": {
+        "state": "Uttar Pradesh",
+        "district": "AZAMGARH",
+        "historical_rain": [
+            333.59999999999997,
+            360.4,
+            0.0
+        ],
+        "historical_gw": [
+            -6.495358888888889,
+            -4.227833333333333,
+            -3.2750000000000004
+        ]
+    },
+    "Uttar Pradesh_BAHRAICH": {
+        "state": "Uttar Pradesh",
+        "district": "BAHRAICH",
+        "historical_rain": [
+            471.2,
+            562.4,
+            31.0
+        ],
+        "historical_gw": [
+            -5.143657680491551,
+            -3.8453908602150535,
+            -3.590875
+        ]
+    },
+    "Uttar Pradesh_BALLIA": {
+        "state": "Uttar Pradesh",
+        "district": "BALLIA",
+        "historical_rain": [
+            16.8,
+            23.599999999999998,
+            161.0
+        ],
+        "historical_gw": [
+            -5.846161290322581,
+            -5.798333333333334,
+            -5.24486559139785
+        ]
+    },
+    "Uttar Pradesh_BANDA": {
+        "state": "Uttar Pradesh",
+        "district": "BANDA",
+        "historical_rain": [
+            359.0,
+            164.8,
+            22.2
+        ],
+        "historical_gw": [
+            -22.630833333333335,
+            -20.950277777777778,
+            -20.759999999999998
+        ]
+    },
+    "Uttar Pradesh_BARABANKI": {
+        "state": "Uttar Pradesh",
+        "district": "BARABANKI",
+        "historical_rain": [
+            211.2,
+            292.0,
+            45.5
+        ],
+        "historical_gw": [
+            -9.380483870967742,
+            -8.31975806451613,
+            -7.666499999999999
+        ]
+    },
+    "Uttar Pradesh_BIJNOR": {
+        "state": "Uttar Pradesh",
+        "district": "BIJNOR",
+        "historical_rain": [
+            74022.3,
+            87.0,
+            0.0
+        ],
+        "historical_gw": [
+            -6.145149122807017,
+            -5.3113828125,
+            -5.36775
+        ]
+    },
+    "Uttar Pradesh_BUDAUN": {
+        "state": "Uttar Pradesh",
+        "district": "BUDAUN",
+        "historical_rain": [
+            28.5,
+            0.0,
+            10.5
+        ],
+        "historical_gw": [
+            -21.2409375,
+            -21.7025,
+            -19.81994444444444
+        ]
+    },
+    "Uttar Pradesh_CHANDAULI": {
+        "state": "Uttar Pradesh",
+        "district": "CHANDAULI",
+        "historical_rain": [
+            122.39999999999999,
+            203.2,
+            32.2
+        ],
+        "historical_gw": [
+            -4.4888034562211985,
+            -2.144032258064516,
+            -1.024125
+        ]
+    },
+    "Uttar Pradesh_FATEHPUR": {
+        "state": "Uttar Pradesh",
+        "district": "FATEHPUR",
+        "historical_rain": [
+            180.9,
+            181.1,
+            23.4
+        ],
+        "historical_gw": [
+            -19.4253311827957,
+            -27.89125,
+            -26.539
+        ]
+    },
+    "Uttar Pradesh_GHAZIPUR": {
+        "state": "Uttar Pradesh",
+        "district": "GHAZIPUR",
+        "historical_rain": [
+            118.8,
+            294.4,
+            38.8
+        ],
+        "historical_gw": [
+            -8.803994623655914,
+            -5.76465069124424,
+            -4.426916666666667
+        ]
+    },
+    "Uttar Pradesh_GORAKHPUR": {
+        "state": "Uttar Pradesh",
+        "district": "GORAKHPUR",
+        "historical_rain": [
+            245.20000000000002,
+            219.0,
+            0.0
+        ],
+        "historical_gw": [
+            -3.87305564516129,
+            -2.406416666666667,
+            -2.5630416666666664
+        ]
+    },
+    "Uttar Pradesh_Hapur": {
+        "state": "Uttar Pradesh",
+        "district": "Hapur",
+        "historical_rain": [
+            115.19999999999999,
+            232.60000000000002,
+            210.79999999999998
+        ],
+        "historical_gw": [
+            -10.876370967741936,
+            -9.324301075268817,
+            -7.553333333333333
+        ]
+    },
+    "Uttar Pradesh_JAUNPUR": {
+        "state": "Uttar Pradesh",
+        "district": "JAUNPUR",
+        "historical_rain": [
+            223.2,
+            264.2,
+            10.2
+        ],
+        "historical_gw": [
+            -5.415222043010752,
+            -2.8704290322580643,
+            -1.1195833333333334
+        ]
+    },
+    "Uttar Pradesh_LUCKNOW": {
+        "state": "Uttar Pradesh",
+        "district": "LUCKNOW",
+        "historical_rain": [
+            224.0,
+            348.8,
+            53.2
+        ],
+        "historical_gw": [
+            -23.82540322580645,
+            -20.89993010752688,
+            -24.170033333333333
+        ]
+    },
+    "Uttar Pradesh_MAU": {
+        "state": "Uttar Pradesh",
+        "district": "MAU",
+        "historical_rain": [
+            192.4,
+            190.0,
+            42.4
+        ],
+        "historical_gw": [
+            -6.819868817204301,
+            -7.267120967741936,
+            -7.0813749999999995
+        ]
+    },
+    "Uttar Pradesh_MORADABAD": {
+        "state": "Uttar Pradesh",
+        "district": "MORADABAD",
+        "historical_rain": [
+            62.599999999999994,
+            172.8,
+            71.6
+        ],
+        "historical_gw": [
+            -18.321083333333334,
+            -18.03946264367816,
+            -18.46527777777778
+        ]
+    },
+    "Uttar Pradesh_MUZAFFARNAGAR": {
+        "state": "Uttar Pradesh",
+        "district": "MUZAFFARNAGAR",
+        "historical_rain": [
+            882.8,
+            2008.0,
+            98.0
+        ],
+        "historical_gw": [
+            -20.671135791090627,
+            -25.72428494623656,
+            -25.182875
+        ]
+    },
+    "Uttar Pradesh_PRATAPGARH": {
+        "state": "Uttar Pradesh",
+        "district": "PRATAPGARH",
+        "historical_rain": [
+            236.6,
+            328.8,
+            101.4
+        ],
+        "historical_gw": [
+            -8.992684792626727,
+            -7.358677419354839,
+            -7.043375
+        ]
+    },
+    "Uttar Pradesh_RAMPUR": {
+        "state": "Uttar Pradesh",
+        "district": "RAMPUR",
+        "historical_rain": [
+            78.0,
+            124.0,
+            0.0
+        ],
+        "historical_gw": [
+            -7.055594162826421,
+            -7.0723005952380955,
+            -7.161833333333333
+        ]
+    },
+    "Uttar Pradesh_SAHARANPUR": {
+        "state": "Uttar Pradesh",
+        "district": "SAHARANPUR",
+        "historical_rain": [
+            315.4,
+            1153.6,
+            126.39999999999999
+        ],
+        "historical_gw": [
+            -8.380860215053763,
+            -7.423879032258065,
+            -6.82575
+        ]
+    },
+    "Uttar Pradesh_SHAMLI": {
+        "state": "Uttar Pradesh",
+        "district": "SHAMLI",
+        "historical_rain": [
+            165.6,
+            325.4,
+            131.0
+        ],
+        "historical_gw": [
+            -15.516199423963133,
+            -11.88711607142857,
+            -10.005375
+        ]
+    },
+    "Uttar Pradesh_VARANASI": {
+        "state": "Uttar Pradesh",
+        "district": "VARANASI",
+        "historical_rain": [
+            62.0,
+            149.0,
+            238.4
+        ],
+        "historical_gw": [
+            -0.7730344827586206,
+            -1.8899166666666667,
+            -2.1438951612903225
+        ]
+    },
+    "Uttarakhand_Dehradun": {
+        "state": "Uttarakhand",
+        "district": "Dehradun",
+        "historical_rain": [
+            273.2,
+            1497.6,
+            184.0
+        ],
+        "historical_gw": [
+            55.62541666666666,
+            60.70974358974359,
+            32.75333333333333
+        ]
+    },
+    "Uttarakhand_Haridwar": {
+        "state": "Uttarakhand",
+        "district": "Haridwar",
+        "historical_rain": [
+            440.32,
+            705.1,
+            910.5999999999999
+        ],
+        "historical_gw": [
+            -8.262108333333334,
+            -7.423879032258065,
+            -6.884763888888888
+        ]
+    },
+    "Uttarakhand_Nainital": {
+        "state": "Uttarakhand",
+        "district": "Nainital",
+        "historical_rain": [
+            7618.5,
+            9.0,
+            50.0
+        ],
+        "historical_gw": [
+            48.65792625661376,
+            74.7078671875,
+            20.4035
+        ]
+    },
+    "Uttarakhand_UDHAM SINGH NAGAR": {
+        "state": "Uttarakhand",
+        "district": "UDHAM SINGH NAGAR",
+        "historical_rain": [
+            222.0,
+            350.79999999999995,
+            602.2
+        ],
+        "historical_gw": [
+            6.5420476190476196,
+            6.795505376344086,
+            6.743435185185185
+        ]
+    },
+    "West Bengal_BANKURA": {
+        "state": "West Bengal",
+        "district": "BANKURA",
+        "historical_rain": [
+            283.4,
+            166.6,
+            17.8
+        ],
+        "historical_gw": [
+            -19.483430107526882,
+            -18.826209677419353,
+            -19.160666666666668
+        ]
+    },
+    "West Bengal_BIRBHUM": {
+        "state": "West Bengal",
+        "district": "BIRBHUM",
+        "historical_rain": [
+            31.0,
+            542.5,
+            114.2
+        ],
+        "historical_gw": [
+            -25.080166666666667,
+            -25.1505,
+            -25.188
+        ]
+    },
+    "West Bengal_MURSHIDABAD": {
+        "state": "West Bengal",
+        "district": "MURSHIDABAD",
+        "historical_rain": [
+            1177.5,
+            857.4000000000001,
+            128.39999999999998
+        ],
+        "historical_gw": [
+            -6.5462096774193546,
+            -4.668263888888889,
+            -3.6575666666666664
+        ]
+    },
+    "West Bengal_NADIA": {
+        "state": "West Bengal",
+        "district": "NADIA",
+        "historical_rain": [
+            3818.0,
+            1376.0,
+            286.0
+        ],
+        "historical_gw": [
+            -4.2693279569892475,
+            -2.3503118279569892,
+            -2.0881041666666667
+        ]
+    },
+    "West Bengal_NORTH 24 PARGANAS": {
+        "state": "West Bengal",
+        "district": "NORTH 24 PARGANAS",
+        "historical_rain": [
+            1068.1200000000001,
+            305.1,
+            1495.5
+        ],
+        "historical_gw": [
+            -11.798951612903226,
+            -9.728725,
+            -10.85063990015361
+        ]
+    }
+}

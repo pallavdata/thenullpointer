@@ -1,0 +1,240 @@
+[
+    {
+        "State": "Andhra Pradesh",
+        "District": "Nellore",
+        "Mean_WaterLevel_mbgl": 66.01638166894665,
+        "Mean_Rainfall_mm": 5.770588235294118,
+        "Mean_pH": 7.587277701778386
+    },
+    {
+        "State": "Assam",
+        "District": "Cachar",
+        "Mean_WaterLevel_mbgl": 2.4478317373461014,
+        "Mean_Rainfall_mm": 5.683310533515732,
+        "Mean_pH": 7.610923392612859
+    },
+    {
+        "State": "Bihar",
+        "District": "Bhagalpur",
+        "Mean_WaterLevel_mbgl": 15.025991792065664,
+        "Mean_Rainfall_mm": 5.871956224350205,
+        "Mean_pH": 7.606224350205198
+    },
+    {
+        "State": "Bihar",
+        "District": "Gaya",
+        "Mean_WaterLevel_mbgl": 14.999179206566348,
+        "Mean_Rainfall_mm": 5.541450068399453,
+        "Mean_pH": 7.6010670314637485
+    },
+    {
+        "State": "Chhattisgarh",
+        "District": "Bilaspur",
+        "Mean_WaterLevel_mbgl": 27.26313953488372,
+        "Mean_Rainfall_mm": 5.00547195622435,
+        "Mean_pH": 7.57233926128591
+    },
+    {
+        "State": "Gujarat",
+        "District": "Ahmedabad",
+        "Mean_WaterLevel_mbgl": 116.35722298221614,
+        "Mean_Rainfall_mm": 5.486730506155951,
+        "Mean_pH": 7.597715458276334
+    },
+    {
+        "State": "Gujarat",
+        "District": "Rajkot",
+        "Mean_WaterLevel_mbgl": 117.5565389876881,
+        "Mean_Rainfall_mm": 6.131053351573188,
+        "Mean_pH": 7.62172366621067
+    },
+    {
+        "State": "Haryana",
+        "District": "Gurugram",
+        "Mean_WaterLevel_mbgl": 196.22638850889192,
+        "Mean_Rainfall_mm": 5.46484268125855,
+        "Mean_pH": 7.615102599179207
+    },
+    {
+        "State": "Haryana",
+        "District": "Hisar",
+        "Mean_WaterLevel_mbgl": 198.4041313269494,
+        "Mean_Rainfall_mm": 6.316963064295486,
+        "Mean_pH": 7.618290013679891
+    },
+    {
+        "State": "Himachal Pradesh",
+        "District": "Shimla",
+        "Mean_WaterLevel_mbgl": 3.381949384404925,
+        "Mean_Rainfall_mm": 5.812517099863201,
+        "Mean_pH": 7.599774281805746
+    },
+    {
+        "State": "Jharkhand",
+        "District": "Ranchi",
+        "Mean_WaterLevel_mbgl": 26.40294801641587,
+        "Mean_Rainfall_mm": 5.174829001367989,
+        "Mean_pH": 7.5945690834473325
+    },
+    {
+        "State": "Karnataka",
+        "District": "Mysuru",
+        "Mean_WaterLevel_mbgl": 100.68900136798906,
+        "Mean_Rainfall_mm": 5.344596443228454,
+        "Mean_pH": 7.574829001367989
+    },
+    {
+        "State": "Karnataka",
+        "District": "Tumakuru",
+        "Mean_WaterLevel_mbgl": 97.00288645690834,
+        "Mean_Rainfall_mm": 5.652941176470589,
+        "Mean_pH": 7.612735978112175
+    },
+    {
+        "State": "Kerala",
+        "District": "Kozhikode",
+        "Mean_WaterLevel_mbgl": 2.370013679890561,
+        "Mean_Rainfall_mm": 5.6924760601915185,
+        "Mean_pH": 7.599042407660738
+    },
+    {
+        "State": "Kerala",
+        "District": "Palakkad",
+        "Mean_WaterLevel_mbgl": 4.738358413132695,
+        "Mean_Rainfall_mm": 4.952667578659371,
+        "Mean_pH": 7.600984952120383
+    },
+    {
+        "State": "Madhya Pradesh",
+        "District": "Indore",
+        "Mean_WaterLevel_mbgl": 55.699165526675785,
+        "Mean_Rainfall_mm": 6.185909712722298,
+        "Mean_pH": 7.614856361149111
+    },
+    {
+        "State": "Madhya Pradesh",
+        "District": "Ujjain",
+        "Mean_WaterLevel_mbgl": 54.892558139534884,
+        "Mean_Rainfall_mm": 5.258686730506156,
+        "Mean_pH": 7.607113543091655
+    },
+    {
+        "State": "Maharashtra",
+        "District": "Nagpur",
+        "Mean_WaterLevel_mbgl": 93.66585499316007,
+        "Mean_Rainfall_mm": 5.766347469220246,
+        "Mean_pH": 7.606662106703147
+    },
+    {
+        "State": "Maharashtra",
+        "District": "Nashik",
+        "Mean_WaterLevel_mbgl": 97.19585499316005,
+        "Mean_Rainfall_mm": 5.414637482900137,
+        "Mean_pH": 7.589357045143639
+    },
+    {
+        "State": "Odisha",
+        "District": "Balasore",
+        "Mean_WaterLevel_mbgl": 13.319699042407661,
+        "Mean_Rainfall_mm": 5.465663474692202,
+        "Mean_pH": 7.606142270861834
+    },
+    {
+        "State": "Odisha",
+        "District": "Ganjam",
+        "Mean_WaterLevel_mbgl": 13.541313269493845,
+        "Mean_Rainfall_mm": 4.34514363885089,
+        "Mean_pH": 7.584487004103967
+    },
+    {
+        "State": "Punjab",
+        "District": "Jalandhar",
+        "Mean_WaterLevel_mbgl": 187.3396853625171,
+        "Mean_Rainfall_mm": 4.377564979480164,
+        "Mean_pH": 7.608358413132695
+    },
+    {
+        "State": "Punjab",
+        "District": "Sangrur",
+        "Mean_WaterLevel_mbgl": 192.9622024623803,
+        "Mean_Rainfall_mm": 4.9593707250342,
+        "Mean_pH": 7.590998632010945
+    },
+    {
+        "State": "Rajasthan",
+        "District": "Bikaner",
+        "Mean_WaterLevel_mbgl": 146.67154582763337,
+        "Mean_Rainfall_mm": 5.8960328317373465,
+        "Mean_pH": 7.615389876880985
+    },
+    {
+        "State": "Rajasthan",
+        "District": "Sikar",
+        "Mean_WaterLevel_mbgl": 137.96489740082077,
+        "Mean_Rainfall_mm": 5.872366621067031,
+        "Mean_pH": 7.586320109439125
+    },
+    {
+        "State": "Tamil Nadu",
+        "District": "Chennai",
+        "Mean_WaterLevel_mbgl": 108.3575512995896,
+        "Mean_Rainfall_mm": 4.232284541723667,
+        "Mean_pH": 7.58484268125855
+    },
+    {
+        "State": "Tamil Nadu",
+        "District": "Madurai",
+        "Mean_WaterLevel_mbgl": 113.8209439124487,
+        "Mean_Rainfall_mm": 3.8101231190150475,
+        "Mean_pH": 7.611627906976745
+    },
+    {
+        "State": "Telangana",
+        "District": "Hyderabad",
+        "Mean_WaterLevel_mbgl": 86.37367989056088,
+        "Mean_Rainfall_mm": 4.642544459644323,
+        "Mean_pH": 7.614678522571819
+    },
+    {
+        "State": "Telangana",
+        "District": "Karimnagar",
+        "Mean_WaterLevel_mbgl": 89.38621067031464,
+        "Mean_Rainfall_mm": 5.4937072503419975,
+        "Mean_pH": 7.585554035567715
+    },
+    {
+        "State": "Uttar Pradesh",
+        "District": "Meerut",
+        "Mean_WaterLevel_mbgl": 85.0100683994528,
+        "Mean_Rainfall_mm": 5.797264021887825,
+        "Mean_pH": 7.6030779753761975
+    },
+    {
+        "State": "Uttar Pradesh",
+        "District": "Varanasi",
+        "Mean_WaterLevel_mbgl": 86.28916552667579,
+        "Mean_Rainfall_mm": 6.312038303693571,
+        "Mean_pH": 7.579603283173734
+    },
+    {
+        "State": "Uttarakhand",
+        "District": "Udham Singh Nagar",
+        "Mean_WaterLevel_mbgl": 7.928775649794802,
+        "Mean_Rainfall_mm": 5.349589603283174,
+        "Mean_pH": 7.6143638850889195
+    },
+    {
+        "State": "West Bengal",
+        "District": "Nadia",
+        "Mean_WaterLevel_mbgl": 8.430150478796168,
+        "Mean_Rainfall_mm": 5.9811217510259915,
+        "Mean_pH": 7.604117647058823
+    },
+    {
+        "State": "West Bengal",
+        "District": "Purba Medinipur",
+        "Mean_WaterLevel_mbgl": 8.403050615595076,
+        "Mean_Rainfall_mm": 5.600683994528044,
+        "Mean_pH": 7.6102872777017785
+    }
+]

@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<style>
+    #data>div,
+    #data2>div {
+        background-color: rgba(0, 0, 0, 0.023);
+        backdrop-filter: blur(10px)
+    }
+
+    #data .name,
+    #data2 .name {
+        font-size: 20px;
+        font-weight: bolder;
+    }
+</style>
+
+<body class="container pt-2">
+    <h2 class="text-center mt-2 mb-4">Real time Groundwater resource evaluation</h2>
+    <form class="container" method="get" action="" id="graph-form">
+        {% csrf_token %}
+        <label for="exampleFormControlTextarea1" class="form-label">State</label>
+        <select class="form-select" aria-label="Default select example" id="state">
+            <option selected disabled>Choose State</option>
+        </select>
+
+        <label for="exampleFormControlTextarea1" class="form-label mt-3">District</label>
+        <select class="form-select" aria-label="Default select example" id="district" disabled>
+
+        </select>
+        <button type="submit" class="btn btn-primary mt-2">See Analysis</button>
+    </form>
+    <div class="row d-none gap-2 justify-content-around mt-2" id="data">
+        <h3 class="text-center my-3">Real Time Ground Water Monitoring</h3>
+        <div class="waterlevel col-3 p-2 rounded">
+            <div><span class="name">Water Level</span> <span>(Mean)</span></div>
+            <div class="val"></div>
+        </div>
+        <div class="rainfall col-3 p-2 rounded">
+            <div><span class="name">Rain Fall</span> <span>(Mean)</span></div>
+            <div class="val"></div>
+        </div>
+        <div class="ph col-3 p-2 rounded">
+            <div><span class="name">pH Value</span> <span>(Mean)</span></div>
+            <div class="val"></div>
+        </div>
+
+        <div class="hardness col-3 p-2 rounded">
+            <div><span class="name">Water Hardness</span> <span>(Mean)</span></div>
+            <div class="val"></div>
+        </div>
+
+        <div class="fluc col-5 p-2 rounded">
+            <div class="name">Real Time Fluctuation</div>
+            <div class="val"></div>
+        </div>
+        <div class="recharge col-5 p-2 rounded">
+            <div class="name">Real Time Recharge rate</div>
+            <div class="val"></div>
+        </div>
+        <div class="water_q col-5 p-2 rounded">
+            <div class="name">Water Quality</div>
+            <div class="val"></div>
+        </div>
+    </div>
+
+    <div class="row d-none gap-2 justify-content-around mt-2" id="data2">
+        <div class="groundlevel col-5 p-2 rounded">
+            <div><span class="name">GroundWater Level</span> <span>(Monthly)</span></div>
+            <div class="val"></div>
+        </div>
+        <div class="crops col-5 p-2 rounded">
+            <div class="name">Crops</div>
+            <div class="val"></div>
+        </div>
+
+        <div class="predicted_depletion col-5 p-2 rounded">
+            <div><span class="name">Depletion</span> <span>(Monthly)</span></div>
+            <div class="val"></div>
+        </div>
+    </div>
+</body>
+<script>
+
+    const data2 = document.querySelector("#data2");
+
+
+
+    // Function to update form action based on selections
+    function updateFormAction() {
+        var state = document.getElementById('state').value;
+        var district = document.getElementById('district').value;
+        var form = document.getElementById('graph-form');
+        if (state && district) {  // Only set if both are selected
+            form.action = '/graph/' + state + '/' + district + '/';
+        } else {
+            form.action = '';  // Reset if not fully selected
+        }
+    }
+
+    async function getGroundwaterPrediction(state, district) {
+        const requestData = {
+            "state": state,
+            "district": district
+        };
+
+        try {
+            const response = await fetch('/predict-depletion/', {
+                method: 'POST',
+                body: JSON.stringify(requestData)
+            });
+
+            const results = await response.json();
+
+            if (response.ok) {
+                data2.querySelector(".groundlevel>.val").innerHTML = results.estimated_groundwater_level_m;
+                // data2.querySelector(".rainfall_next_month>.val").innerHTML = results.predicted_next_month_rainfall;
+                data2.querySelector(".predicted_depletion>.val").innerHTML = results.predicted_depletion;
+                data2.classList.remove("d-none");
+
+            } else {
+                console.error("API Error:", results.error || results);
+                return null
+            }
+        } catch (error) {
+            console.error("Network or script error:", error);
+            return null
+        }
+    }
+
+
+
+    async function getCropSuggestion(state, district) {
+        const requestData = {
+            "state": state,
+            "district": district
+        };
+
+        try {
+            // The API endpoint we created in Django
+            const response = await fetch('/predict-crop/', {
+                method: 'POST',
+                body: JSON.stringify(requestData)
+            });
+
+            const results = await response.json();
+
+            if (response.ok) {
+                // console.log("results.predicted_crop",results.predicted_crop)
+                data2.querySelector(".crops>.val").innerHTML = results.result;
+                data2.classList.remove("d-none");
+
+            } else {
+                // Display error messages sent from the Django server
+                console.error("API Error:", results.error || "An unknown error occurred.");
+            }
+        } catch (error) {
+            console.error("Network or script error:", error);
+        }
+    }
+
+
+
+
+
+
+
+
+
+
+    // Data: Indian states and their districts (subset for example; sourced from official lists as of 2024-2025)
+    const stateDistricts = { "Andhra Pradesh": ["KURNOOL", "GUNTUR", "ANANTAPUR", "CHITTOOR", "KRISHNA", "Kadapa", "NELLORE", "PRAKASAM", "VISAKHAPATNAM", "VIZIANAGARAM"], "Assam": ["BONGAIGAON", "DHUBRI", "KAMRUP", "JORHAT", "NAGAON", "SONITPUR"], "Bihar": ["AURANGABAD", "BEGUSARAI", "BHAGALPUR", "BUXAR", "ROHTAS", "KATIHAR", "PATNA"], "Chandigarh": ["CHANDIGARH"], "Chhattisgarh": ["SURGUJA", "BILASPUR", "KORIYA", "DHAMTARI", "DURG", "BASTAR", "KORBA", "MAHASAMUND", "RAIPUR", "KANKER", "RAIGARH", "RAJNANDGAON"], "Goa": ["SOUTH GOA", "NORTH GOA"], "Gujarat": ["Ahmedabad", "Amreli", "Anand", "Bharuch", "Bhavnagar", "Banaskantha", "Gandhinagar", "Rajkot", "Jamnagar", "Junagadh", "Morbi", "Kheda", "Navsari", "Patan", "Porbandar", "Surat", "Surendranagar", "Vadodara", "Valsad", "Gir Somnath"], "Haryana": ["AMBALA", "JHAJJAR", "FARIDABAD", "HISAR", "JIND", "KAITHAL", "KARNAL", "Palwal", "PANCHKULA", "PANIPAT", "REWARI", "SIRSA", "SONIPAT", "KURUKSHETRA", "YAMUNANAGAR"], "Jharkhand": ["BOKARO", "DEOGHAR", "RAMGARH", "RANCHI"], "Karnataka": ["Ballari", "Bidar", "Chikkamagaluru", "Chitradurga", "Gadag", "Koppal", "Davanagere", "Hassan", "Dharwad", "Kolar", "Mandya", "Raichur", "Haveri", "Shivamogga", "Udupi"], "Kerala": ["Alappuzha", "KOZHIKODE", "KANNUR", "KASARAGOD", "ERNAKULAM", "Kollam", "KOTTAYAM", "MALAPPURAM", "PALAKKAD", "THIRUVANANTHAPURAM", "THRISSUR"], "Madhya Pradesh": ["BALAGHAT", "BETUL", "BHIND", "BHOPAL", "CHHATARPUR", "CHHINDWARA", "DAMOH", "DATIA", "DEWAS", "SHAHDOL", "DHAR", "GUNA", "GWALIOR", "INDORE", "JABALPUR", "KATNI", "Khandwa", "Khargone", "MANDSAUR", "UJJAIN", "NEEMUCH", "RATLAM", "REWA", "SAGAR", "SATNA", "SEHORE", "SEONI", "SHIVPURI", "SINGRAULI", "VIDISHA"], "Maharashtra": ["Amravati", "Akola", "Jalgaon", "Aurangabad", "Solapur", "Beed", "Bhandara", "Thane", "Chandrapur", "Dhule", "Gondia", "Wardha", "Kolhapur", "Jalna", "Nagpur", "Nanded", "Nandurbar", "Nashik", "Parbhani", "Pune", "Satara", "Yavatmal"], "Nagaland": ["DIMAPUR"], "Odisha": ["BALANGIR", "GANJAM", "CUTTACK", "KORAPUT", "JHARSUGUDA", "PURI", "SUNDARGARH", "SAMBALPUR"], "Puducherry": ["Karaikal", "Puducherry"], "Punjab": ["FAZILKA", "AMRITSAR", "BARNALA", "GURDASPUR", "BATHINDA", "HOSHIARPUR", "JALANDHAR", "KAPURTHALA", "LUDHIANA", "SANGRUR", "MOGA", "PATIALA"], "Rajasthan": ["AJMER", "BANSWARA", "BHARATPUR", "BIKANER", "BUNDI", "CHITTORGARH", "CHURU", "DAUSA", "DHOLPUR", "SIKAR", "SAWAI MADHOPUR", "HANUMANGARH", "KARAULI", "JAIPUR", "JHUNJHUNU", "JODHPUR", "KOTA", "NAGAUR", "PALI", "TONK", "UDAIPUR"], "Tamil Nadu": ["Vellore", "Chennai", "Coimbatore", "Cuddalore", "Erode", "Krishnagiri", "Tirunelveli", "Sivaganga", "Namakkal", "Thoothukudi", "Thanjavur", "Madurai", "Nagapattinam", "Kanyakumari", "Ramanathapuram", "Pudukkottai", "Virudhunagar", "Salem", "Theni", "Tiruchirappalli", "Tiruppur", "Tiruvannamalai", "Viluppuram"], "Telangana": ["ADILABAD", "HYDERABAD", "KARIMNAGAR", "KHAMMAM", "MAHBUBNAGAR", "NALGONDA", "NIZAMABAD", "MEDAK"], "Tripura": ["WEST TRIPURA"], "Uttar Pradesh": ["AGRA", "AMBEDKAR NAGAR", "ALIGARH", "AZAMGARH", "BAHRAICH", "BALLIA", "BANDA", "BARABANKI", "BIJNOR", "BUDAUN", "Sambhal", "SAHARANPUR", "FATEHPUR", "GHAZIABAD", "GHAZIPUR", "GORAKHPUR", "Hapur", "HATHRAS", "JAUNPUR", "MUZAFFARNAGAR", "LUCKNOW", "MAU", "MEERUT", "MORADABAD", "CHANDAULI", "PRATAPGARH", "RAMPUR", "SHAMLI", "VARANASI"], "Uttarakhand": ["Dehradun", "Nainital", "Haridwar", "UDHAM SINGH NAGAR"], "West Bengal": ["MURSHIDABAD", "DAKSHIN DINAJPUR", "NORTH 24 PARGANAS", "BANKURA", "BIRBHUM", "NADIA", "KOLKATA"] };
+    const districtSelect = document.getElementById('district');
+
+    // Function to populate states
+    function populateStates() {
+        const stateSelect = document.getElementById('state');
+        for (let state in stateDistricts) {
+            const option = document.createElement('option');
+            option.value = state;
+            option.textContent = state;
+            stateSelect.appendChild(option);
+        }
+    }
+
+    async function fetchdata(url) {
+        try {
+            const response = await fetch(url, {
+                method: 'GET',
+            });
+
+            if (!response.ok) {
+                throw new Error(`HTTP error! Status: ${response.status}`);
+            }
+
+            const data = await response.json();  // Parse the JSON response
+            return data;  // This returns the data to the caller
+        } catch (error) {
+            console.error('Error:', error);
+            throw error;  // Re-throw to let the caller handle it
+        }
+    }
+
+
+    // Function to populate districts based on selected state
+    function populateDistricts(selectedState) {
+        districtSelect.innerHTML = '<option value="" selected disabled>Choose District</option>';
+
+        if (selectedState && stateDistricts[selectedState]) {
+            stateDistricts[selectedState].forEach(district => {
+                const option = document.createElement('option');
+                option.value = district;
+                option.textContent = district;
+                districtSelect.appendChild(option);
+            });
+            districtSelect.disabled = false
+        }
+    }
+    const data = document.querySelector("#data");
+
+    // Event listener for state change
+    document.getElementById('state').addEventListener('change', (event) => {
+        districtSelect.disabled = true
+        populateDistricts(event.target.value);
+        data.classList.add("d-none");
+        data2.classList.add("d-none");
+    });
+
+    function display_data(waterlevel, rainfall, ph, hardness, fluc, recharge, water_quality) {
+        data.classList.remove("d-none");
+        if (waterlevel) {
+            const wl = data.querySelector(".waterlevel");
+            data.querySelector(".waterlevel>.val").innerHTML = `${waterlevel} mbgl`;
+            wl.classList.remove("d-none");
+        }
+        else {
+            data.querySelector(".waterlevel").classList.add("d-none");
+        }
+        if (rainfall) {
+            const rf = data.querySelector(".rainfall");
+            data.querySelector(".rainfall>.val").innerHTML = `${rainfall} mm`;
+            rf.classList.remove("d-none");
+        }
+        else {
+            data.querySelector(".rainfall").classList.add("d-none");
+        }
+        if (ph) {
+            const p = data.querySelector(".ph");
+            data.querySelector(".ph>.val").innerHTML = `${ph}`;
+            p.classList.remove("d-none");
+        }
+        else {
+            data.querySelector(".ph").classList.add("d-none");
+        }
+        if (hardness) {
+            const p = data.querySelector(".hardness");
+            data.querySelector(".hardness>.val").innerHTML = `${hardness}`;
+            p.classList.remove("d-none");
+        }
+        else {
+            data.querySelector(".hardness").classList.add("d-none");
+        }
+        if (fluc) {
+            const fl = data.querySelector(".fluc");
+            data.querySelector(".fluc>.val").innerHTML = `${fluc}`;
+            fl.classList.remove("d-none");
+        }
+        else {
+            data.querySelector(".fluc").classList.add("d-none");
+        }
+        if (recharge) {
+            const rech = data.querySelector(".recharge");
+            data.querySelector(".recharge>.val").innerHTML = `${recharge}%`;
+            rech.classList.remove("d-none");
+        }
+        else {
+            data.querySelector(".recharge").classList.add("d-none");
+        }
+        if (recharge) {
+            const wq = data.querySelector(".water_q");
+            data.querySelector(".water_q>.val").innerHTML = `${water_quality}`;
+            wq.classList.remove("d-none");
+        }
+        else {
+            data.querySelector(".water_q").classList.add("d-none");
+        }
+
+    }
+
+    document.getElementById('district').addEventListener('change', async (event) => {
+        updateFormAction()
+        const val = event.target.value;
+        if (val) {
+            const state = document.getElementById('state').value
+            const url = `/metadata/${state}/${val}`;
+            try {
+                const data = await fetchdata(url);
+                const data2 = await getGroundwaterPrediction(state, val)
+                const data3 = await getCropSuggestion(state, val)
+                if (data) {
+                    console.log("data", data)
+                    display_data(data["waterlevel"], data["rainfall"], data["ph"], data["hardness"], data["data_level"], data["recharge_rate"], data["water_quality"])
+                }
+            } catch (error) {
+                console.error('Error fetching data:', error);
+            }
+        }
+    });
+
+
+    // Initialize on page load
+    window.onload = populateStates;
+
+</script>
+
+</html>
