@@ -1,0 +1,9 @@
+Django==5.1.7
+djangorestframework
+onnxruntime
+numpy
+pandas
+matplotlib
+joblib
+requests
+python-dotenv
